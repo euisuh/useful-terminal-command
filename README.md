@@ -31,3 +31,7 @@ diskutil list                                # disks and partitions
 lsof -nP -iTCP -sTCP:LISTEN    # processes listening on TCP ports
 networksetup -listallhardwareports   # interface names (en0, ...)
 ```
+
+## License
+
+MIT, see [LICENSE](LICENSE).
